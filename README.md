@@ -1,4 +1,3 @@
-# FishDAO - Blockchain Smart Fisheries DAO
 
 ## Overview
 
